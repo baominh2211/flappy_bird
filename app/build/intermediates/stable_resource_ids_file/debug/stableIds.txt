@@ -1,0 +1,2 @@
+com.flappybird.game:style/AppTheme = 0x7f020000
+com.flappybird.game:string/app_name = 0x7f010000

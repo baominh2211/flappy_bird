@@ -1,0 +1,7 @@
+com.flappybird.game.app-pngs-0 D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\build\generated\res\pngs\debug
+com.flappybird.game.app-resValues-1 D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\build\generated\res\resValues\debug
+com.flappybird.game.app-packageDebugResources-2 D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.flappybird.game.app-packageDebugResources-3 D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.flappybird.game.app-merged_res-4 D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\build\intermediates\merged_res\debug
+com.flappybird.game.app-debug-5 D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\debug\res
+com.flappybird.game.app-main-6 D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\main\res

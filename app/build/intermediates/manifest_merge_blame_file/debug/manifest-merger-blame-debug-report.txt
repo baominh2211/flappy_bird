@@ -1,0 +1,51 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.flappybird.game"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10
+11    <application
+11-->D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\main\AndroidManifest.xml:5:5-24:19
+12        android:allowBackup="true"
+12-->D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\main\AndroidManifest.xml:6:9-35
+13        android:debuggable="true"
+14        android:extractNativeLibs="true"
+15        android:icon="@android:mipmap/sym_def_app_icon"
+15-->D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\main\AndroidManifest.xml:7:9-56
+16        android:label="Flappy Bird"
+16-->D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\main\AndroidManifest.xml:8:9-36
+17        android:roundIcon="@android:mipmap/sym_def_app_icon"
+17-->D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\main\AndroidManifest.xml:9:9-61
+18        android:supportsRtl="true"
+18-->D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\main\AndroidManifest.xml:10:9-35
+19        android:testOnly="true"
+20        android:theme="@style/AppTheme" >
+20-->D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\main\AndroidManifest.xml:11:9-40
+21        <activity
+21-->D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\main\AndroidManifest.xml:13:9-22:20
+22            android:name="com.flappybird.game.MainActivity"
+22-->D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\main\AndroidManifest.xml:14:13-41
+23            android:configChanges="orientation|screenSize|keyboardHidden"
+23-->D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\main\AndroidManifest.xml:15:13-74
+24            android:exported="true"
+24-->D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\main\AndroidManifest.xml:17:13-36
+25            android:screenOrientation="portrait" >
+25-->D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\main\AndroidManifest.xml:16:13-49
+26            <intent-filter>
+26-->D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\main\AndroidManifest.xml:18:13-21:29
+27                <action android:name="android.intent.action.MAIN" />
+27-->D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\main\AndroidManifest.xml:19:17-69
+27-->D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\main\AndroidManifest.xml:19:25-66
+28
+29                <category android:name="android.intent.category.LAUNCHER" />
+29-->D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\main\AndroidManifest.xml:20:17-77
+29-->D:\JAVA\FlappyBird-Android-Java\FlappyBird\app\src\main\AndroidManifest.xml:20:27-74
+30            </intent-filter>
+31        </activity>
+32    </application>
+33
+34</manifest>
